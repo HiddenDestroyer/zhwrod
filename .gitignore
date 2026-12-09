@@ -1,0 +1,17 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+# Android build output and signing keys
+app/android/
+app/ios/
+*.apk
+*.aab
+*.keystore
+# Firebase's Android config: each build brings its own (see the README, Notifications)
+google-services.json

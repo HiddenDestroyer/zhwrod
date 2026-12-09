@@ -1,0 +1,6 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+@import 'tailwindcss';
+@import 'uniwind';
+
+@import 'heroui-native/styles';
+@source '../node_modules/heroui-native/lib';
